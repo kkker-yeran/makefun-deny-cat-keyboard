@@ -32,11 +32,11 @@ CAT = (245, 155, 60)
 CAT_DARK = (205, 110, 34)
 CREAM = (255, 241, 214)
 PINK = (244, 141, 160)
-BLUSH = (250, 168, 150)
+BLUSH = (252, 164, 146)  # slightly deeper so the guilt reads at thumbnail size
 KEY = (255, 250, 238)
 KEY_DARK = (88, 98, 118)
 BOARD = (52, 60, 78)
-GOLD = (250, 196, 64)
+GOLD = (252, 200, 58)  # halo gold, a touch brighter against the wall
 
 
 class Canvas:
